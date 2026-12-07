@@ -1,0 +1,268 @@
+{
+"language_code": "eng",
+"language_probability": 0.9551489949226379,
+"text": "But the floor sits below ground level. He lies flat under the bullets and the blast and shoots back.",
+"words": [
+{
+"text": "But",
+"start": 0.04,
+"end": 0.12,
+"type": "word",
+"logprob": -0.00020203932945150882
+},
+{
+"text": " ",
+"start": 0.12,
+"end": 0.16,
+"type": "spacing",
+"logprob": -3.576278118089249e-07
+},
+{
+"text": "the",
+"start": 0.16,
+"end": 0.24,
+"type": "word",
+"logprob": -3.576278118089249e-07
+},
+{
+"text": " ",
+"start": 0.24,
+"end": 0.28,
+"type": "spacing",
+"logprob": -7.271740287251305e-06
+},
+{
+"text": "floor",
+"start": 0.28,
+"end": 0.58,
+"type": "word",
+"logprob": -7.271740287251305e-06
+},
+{
+"text": " ",
+"start": 0.58,
+"end": 0.68,
+"type": "spacing",
+"logprob": -6.6756979322235566e-06
+},
+{
+"text": "sits",
+"start": 0.68,
+"end": 0.96,
+"type": "word",
+"logprob": -6.6756979322235566e-06
+},
+{
+"text": " ",
+"start": 0.96,
+"end": 1.04,
+"type": "spacing",
+"logprob": -8.4638240878121e-06
+},
+{
+"text": "below",
+"start": 1.04,
+"end": 1.54,
+"type": "word",
+"logprob": -8.4638240878121e-06
+},
+{
+"text": " ",
+"start": 1.54,
+"end": 1.66,
+"type": "spacing",
+"logprob": -1.2636104656849056e-05
+},
+{
+"text": "ground",
+"start": 1.66,
+"end": 1.92,
+"type": "word",
+"logprob": -1.2636104656849056e-05
+},
+{
+"text": " ",
+"start": 1.92,
+"end": 1.96,
+"type": "spacing",
+"logprob": -1.6093124941107817e-05
+},
+{
+"text": "level.",
+"start": 1.96,
+"end": 2.26,
+"type": "word",
+"logprob": -3.5920104285954345e-05
+},
+{
+"text": " ",
+"start": 2.26,
+"end": 2.28,
+"type": "spacing",
+"logprob": -5.722029527532868e-06
+},
+{
+"text": "He",
+"start": 3.26,
+"end": 3.34,
+"type": "word",
+"logprob": -5.722029527532868e-06
+},
+{
+"text": " ",
+"start": 3.34,
+"end": 3.38,
+"type": "spacing",
+"logprob": -0.00011073929636040702
+},
+{
+"text": "lies",
+"start": 3.38,
+"end": 3.64,
+"type": "word",
+"logprob": -0.00011073929636040702
+},
+{
+"text": " ",
+"start": 3.64,
+"end": 3.7,
+"type": "spacing",
+"logprob": -1.2755313036905136e-05
+},
+{
+"text": "flat",
+"start": 3.7,
+"end": 4.059,
+"type": "word",
+"logprob": -1.2755313036905136e-05
+},
+{
+"text": " ",
+"start": 4.059,
+"end": 4.42,
+"type": "spacing",
+"logprob": -0.22543945908546448
+},
+{
+"text": "under",
+"start": 4.42,
+"end": 4.58,
+"type": "word",
+"logprob": -0.22543945908546448
+},
+{
+"text": " ",
+"start": 4.58,
+"end": 4.62,
+"type": "spacing",
+"logprob": 0.0
+},
+{
+"text": "the",
+"start": 4.62,
+"end": 4.7,
+"type": "word",
+"logprob": 0.0
+},
+{
+"text": " ",
+"start": 4.7,
+"end": 4.74,
+"type": "spacing",
+"logprob": -3.349725011503324e-05
+},
+{
+"text": "bullets",
+"start": 4.74,
+"end": 5.1,
+"type": "word",
+"logprob": -3.349725011503324e-05
+},
+{
+"text": " ",
+"start": 5.1,
+"end": 5.18,
+"type": "spacing",
+"logprob": -5.221230458118953e-05
+},
+{
+"text": "and",
+"start": 5.18,
+"end": 5.28,
+"type": "word",
+"logprob": -5.221230458118953e-05
+},
+{
+"text": " ",
+"start": 5.28,
+"end": 5.32,
+"type": "spacing",
+"logprob": 0.0
+},
+{
+"text": "the",
+"start": 5.32,
+"end": 5.38,
+"type": "word",
+"logprob": 0.0
+},
+{
+"text": " ",
+"start": 5.38,
+"end": 5.42,
+"type": "spacing",
+"logprob": -0.00020895205670967698
+},
+{
+"text": "blast",
+"start": 5.42,
+"end": 5.9,
+"type": "word",
+"logprob": -0.00020895205670967698
+},
+{
+"text": " ",
+"start": 5.9,
+"end": 6.14,
+"type": "spacing",
+"logprob": -0.04300413653254509
+},
+{
+"text": "and",
+"start": 6.14,
+"end": 6.26,
+"type": "word",
+"logprob": -0.04300413653254509
+},
+{
+"text": " ",
+"start": 6.26,
+"end": 6.32,
+"type": "spacing",
+"logprob": -5.447716102935374e-05
+},
+{
+"text": "shoots",
+"start": 6.32,
+"end": 6.58,
+"type": "word",
+"logprob": -5.447716102935374e-05
+},
+{
+"text": " ",
+"start": 6.58,
+"end": 6.62,
+"type": "spacing",
+"logprob": -2.7418097943154862e-06
+},
+{
+"text": "back.",
+"start": 6.62,
+"end": 6.94,
+"type": "word",
+"logprob": -1.964492676052032e-05
+}
+],
+"transcription_id": "w51PqENBvlrIiHUblJp0",
+"audio_duration_secs": 6.96
+}

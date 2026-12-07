@@ -1,0 +1,44 @@
+{
+"language_code": "eng",
+"language_probability": 0.9834920763969421,
+"text": "Self-defense, not guilty.",
+"words": [
+{
+"text": "Self-defense,",
+"start": 0.12,
+"end": 0.8,
+"type": "word",
+"logprob": -0.04064045774598176
+},
+{
+"text": " ",
+"start": 0.8,
+"end": 0.82,
+"type": "spacing",
+"logprob": -7.843663479434326e-05
+},
+{
+"text": "not",
+"start": 1.64,
+"end": 1.82,
+"type": "word",
+"logprob": -7.843663479434326e-05
+},
+{
+"text": " ",
+"start": 1.82,
+"end": 1.88,
+"type": "spacing",
+"logprob": -2.1576648578047752e-05
+},
+{
+"text": "guilty.",
+"start": 1.88,
+"end": 2.26,
+"type": "word",
+"logprob": -2.6464040274731815e-05
+}
+],
+"transcription_id": "PQYway0gSPRhWIdjdN7v",
+"audio_duration_secs": 2.32
+}

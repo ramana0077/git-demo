@@ -1,0 +1,4 @@
+{
+ "client_id": "231304114251-04h1ukdcso1gk0rlvj1ob2s979rcq86g.apps.googleusercontent.com",
+ "note": "Desktop-app OAuth client ID (not secret). The client secret lives only in the environment network secret (Basic, oauth2.googleapis.com)."
+}

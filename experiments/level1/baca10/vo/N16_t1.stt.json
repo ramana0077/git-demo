@@ -1,0 +1,184 @@
+{
+"language_code": "eng",
+"language_probability": 0.9757087230682373,
+"text": "Four thousand bullets, nearly 400 in that door alone. Not one found him.",
+"words": [
+{
+"text": "Four",
+"start": 0.08,
+"end": 0.34,
+"type": "word",
+"logprob": -0.6946989297866821
+},
+{
+"text": " ",
+"start": 0.34,
+"end": 0.62,
+"type": "spacing",
+"logprob": -0.00010835537250386551
+},
+{
+"text": "thousand",
+"start": 0.62,
+"end": 1.06,
+"type": "word",
+"logprob": -0.00010835537250386551
+},
+{
+"text": " ",
+"start": 1.06,
+"end": 1.14,
+"type": "spacing",
+"logprob": -9.321732068201527e-05
+},
+{
+"text": "bullets,",
+"start": 1.14,
+"end": 1.54,
+"type": "word",
+"logprob": -0.008830624557049305
+},
+{
+"text": " ",
+"start": 1.54,
+"end": 1.56,
+"type": "spacing",
+"logprob": -8.511180931236595e-05
+},
+{
+"text": "nearly",
+"start": 2.18,
+"end": 2.46,
+"type": "word",
+"logprob": -8.511180931236595e-05
+},
+{
+"text": " ",
+"start": 2.46,
+"end": 2.52,
+"type": "spacing",
+"logprob": -0.004086359404027462
+},
+{
+"text": "400",
+"start": 2.52,
+"end": 3.08,
+"type": "word",
+"logprob": -3.139169848509482e-06
+},
+{
+"text": " ",
+"start": 3.08,
+"end": 3.12,
+"type": "spacing",
+"logprob": -4.768360213347478e-06
+},
+{
+"text": "in",
+"start": 3.12,
+"end": 3.2,
+"type": "word",
+"logprob": -4.768360213347478e-06
+},
+{
+"text": " ",
+"start": 3.2,
+"end": 3.24,
+"type": "spacing",
+"logprob": -7.152555099310121e-07
+},
+{
+"text": "that",
+"start": 3.24,
+"end": 3.34,
+"type": "word",
+"logprob": -7.152555099310121e-07
+},
+{
+"text": " ",
+"start": 3.34,
+"end": 3.38,
+"type": "spacing",
+"logprob": -9.059865078597795e-06
+},
+{
+"text": "door",
+"start": 3.38,
+"end": 3.54,
+"type": "word",
+"logprob": -9.059865078597795e-06
+},
+{
+"text": " ",
+"start": 3.54,
+"end": 3.6,
+"type": "spacing",
+"logprob": -1.0609570381348021e-05
+},
+{
+"text": "alone.",
+"start": 3.6,
+"end": 3.96,
+"type": "word",
+"logprob": -0.009162098743217939
+},
+{
+"text": " ",
+"start": 3.96,
+"end": 3.96,
+"type": "spacing",
+"logprob": -2.610649426060263e-05
+},
+{
+"text": "Not",
+"start": 4.68,
+"end": 4.84,
+"type": "word",
+"logprob": -2.610649426060263e-05
+},
+{
+"text": " ",
+"start": 4.84,
+"end": 5.16,
+"type": "spacing",
+"logprob": -1.1205610462639015e-05
+},
+{
+"text": "one",
+"start": 5.16,
+"end": 5.5,
+"type": "word",
+"logprob": -1.1205610462639015e-05
+},
+{
+"text": " ",
+"start": 5.5,
+"end": 5.58,
+"type": "spacing",
+"logprob": -1.6569954823353328e-05
+},
+{
+"text": "found",
+"start": 5.58,
+"end": 5.82,
+"type": "word",
+"logprob": -1.6569954823353328e-05
+},
+{
+"text": " ",
+"start": 5.82,
+"end": 5.86,
+"type": "spacing",
+"logprob": -2.5748875486897305e-05
+},
+{
+"text": "him.",
+"start": 5.86,
+"end": 5.98,
+"type": "word",
+"logprob": -3.585139802453341e-05
+}
+],
+"transcription_id": "nwPv4YxziclH2PIn2GG2",
+"audio_duration_secs": 6.0
+}

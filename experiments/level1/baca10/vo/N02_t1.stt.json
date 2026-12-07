@@ -1,0 +1,282 @@
+{
+"language_code": "eng",
+"language_probability": 0.9870192408561707,
+"text": "New Mexico, 1884. Texas cowboys shoot up the Hispanic village of Frisco just for fun. The lawman can't stop them.",
+"words": [
+{
+"text": "New",
+"start": 0.06,
+"end": 0.14,
+"type": "word",
+"logprob": -6.627816765103489e-05
+},
+{
+"text": " ",
+"start": 0.14,
+"end": 0.18,
+"type": "spacing",
+"logprob": -0.0001928620331455022
+},
+{
+"text": "Mexico,",
+"start": 0.18,
+"end": 0.66,
+"type": "word",
+"logprob": -0.0002594035717525652
+},
+{
+"text": " ",
+"start": 0.66,
+"end": 0.98,
+"type": "spacing",
+"logprob": -4.768370445162873e-07
+},
+{
+"text": "1884.",
+"start": 0.98,
+"end": 1.8,
+"type": "word",
+"logprob": -1.2445275797290378e-05
+},
+{
+"text": " ",
+"start": 1.8,
+"end": 1.8,
+"type": "spacing",
+"logprob": -4.541770613286644e-05
+},
+{
+"text": "Texas",
+"start": 2.74,
+"end": 3.04,
+"type": "word",
+"logprob": -4.541770613286644e-05
+},
+{
+"text": " ",
+"start": 3.04,
+"end": 3.1,
+"type": "spacing",
+"logprob": -0.004785987548530102
+},
+{
+"text": "cowboys",
+"start": 3.1,
+"end": 3.62,
+"type": "word",
+"logprob": -0.004785987548530102
+},
+{
+"text": " ",
+"start": 3.62,
+"end": 3.76,
+"type": "spacing",
+"logprob": -0.0005138983833603561
+},
+{
+"text": "shoot",
+"start": 3.76,
+"end": 3.9,
+"type": "word",
+"logprob": -0.0005138983833603561
+},
+{
+"text": " ",
+"start": 3.9,
+"end": 3.94,
+"type": "spacing",
+"logprob": -1.9073468138230965e-06
+},
+{
+"text": "up",
+"start": 3.94,
+"end": 4.019,
+"type": "word",
+"logprob": -1.9073468138230965e-06
+},
+{
+"text": " ",
+"start": 4.019,
+"end": 4.059,
+"type": "spacing",
+"logprob": 0.0
+},
+{
+"text": "the",
+"start": 4.059,
+"end": 4.1,
+"type": "word",
+"logprob": 0.0
+},
+{
+"text": " ",
+"start": 4.1,
+"end": 4.14,
+"type": "spacing",
+"logprob": -0.0002917817619163543
+},
+{
+"text": "Hispanic",
+"start": 4.14,
+"end": 4.58,
+"type": "word",
+"logprob": -0.0002917817619163543
+},
+{
+"text": " ",
+"start": 4.58,
+"end": 4.64,
+"type": "spacing",
+"logprob": -0.00018368464952800423
+},
+{
+"text": "village",
+"start": 4.64,
+"end": 4.92,
+"type": "word",
+"logprob": -0.00018368464952800423
+},
+{
+"text": " ",
+"start": 4.92,
+"end": 4.96,
+"type": "spacing",
+"logprob": -2.3841855067985307e-07
+},
+{
+"text": "of",
+"start": 4.96,
+"end": 5.04,
+"type": "word",
+"logprob": -2.3841855067985307e-07
+},
+{
+"text": " ",
+"start": 5.04,
+"end": 5.08,
+"type": "spacing",
+"logprob": -0.0006106419023126364
+},
+{
+"text": "Frisco",
+"start": 5.08,
+"end": 5.54,
+"type": "word",
+"logprob": -0.0004442271504861613
+},
+{
+"text": " ",
+"start": 5.54,
+"end": 5.86,
+"type": "spacing",
+"logprob": -0.01607188768684864
+},
+{
+"text": "just",
+"start": 5.86,
+"end": 6.02,
+"type": "word",
+"logprob": -0.01607188768684864
+},
+{
+"text": " ",
+"start": 6.02,
+"end": 6.06,
+"type": "spacing",
+"logprob": -2.3841855067985307e-07
+},
+{
+"text": "for",
+"start": 6.06,
+"end": 6.18,
+"type": "word",
+"logprob": -2.3841855067985307e-07
+},
+{
+"text": " ",
+"start": 6.18,
+"end": 6.22,
+"type": "spacing",
+"logprob": -1.490105023549404e-05
+},
+{
+"text": "fun.",
+"start": 6.22,
+"end": 6.48,
+"type": "word",
+"logprob": -1.6033518932090374e-05
+},
+{
+"text": " ",
+"start": 6.48,
+"end": 6.48,
+"type": "spacing",
+"logprob": -2.50339189733495e-06
+},
+{
+"text": "The",
+"start": 7.02,
+"end": 7.1,
+"type": "word",
+"logprob": -2.50339189733495e-06
+},
+{
+"text": " ",
+"start": 7.1,
+"end": 7.14,
+"type": "spacing",
+"logprob": -0.0015523299807682633
+},
+{
+"text": "lawman",
+"start": 7.14,
+"end": 7.58,
+"type": "word",
+"logprob": -0.03602953703375533
+},
+{
+"text": " ",
+"start": 7.58,
+"end": 7.8,
+"type": "spacing",
+"logprob": -2.7418097943154862e-06
+},
+{
+"text": "can't",
+"start": 7.8,
+"end": 7.96,
+"type": "word",
+"logprob": -7.863966447985149e-05
+},
+{
+"text": " ",
+"start": 7.96,
+"end": 8.039,
+"type": "spacing",
+"logprob": -1.3708974620385561e-05
+},
+{
+"text": "stop",
+"start": 8.039,
+"end": 8.26,
+"type": "word",
+"logprob": -1.3708974620385561e-05
+},
+{
+"text": " ",
+"start": 8.26,
+"end": 8.3,
+"type": "spacing",
+"logprob": -9.536738616588991e-07
+},
+{
+"text": "them.",
+"start": 8.3,
+"end": 8.44,
+"type": "word",
+"logprob": -5.86503156227991e-06
+}
+],
+"transcription_id": "tvWi32sAtgb1wERPk5dB",
+"audio_duration_secs": 8.48
+}

@@ -1,0 +1,226 @@
+{
+"language_code": "eng",
+"language_probability": 0.9579780697822571,
+"text": "But the floor sits below ground level. He lies flat under the bullets and shoots back.",
+"words": [
+{
+"text": "But",
+"start": 0.06,
+"end": 0.16,
+"type": "word",
+"logprob": -0.00027414379292167723
+},
+{
+"text": " ",
+"start": 0.16,
+"end": 0.18,
+"type": "spacing",
+"logprob": -4.768370445162873e-07
+},
+{
+"text": "the",
+"start": 0.18,
+"end": 0.28,
+"type": "word",
+"logprob": -4.768370445162873e-07
+},
+{
+"text": " ",
+"start": 0.28,
+"end": 0.32,
+"type": "spacing",
+"logprob": -6.318072337307967e-06
+},
+{
+"text": "floor",
+"start": 0.32,
+"end": 0.66,
+"type": "word",
+"logprob": -6.318072337307967e-06
+},
+{
+"text": " ",
+"start": 0.66,
+"end": 0.78,
+"type": "spacing",
+"logprob": -8.4638240878121e-06
+},
+{
+"text": "sits",
+"start": 0.78,
+"end": 1.0,
+"type": "word",
+"logprob": -8.4638240878121e-06
+},
+{
+"text": " ",
+"start": 1.0,
+"end": 1.04,
+"type": "spacing",
+"logprob": -6.794906312279636e-06
+},
+{
+"text": "below",
+"start": 1.04,
+"end": 1.3,
+"type": "word",
+"logprob": -6.794906312279636e-06
+},
+{
+"text": " ",
+"start": 1.3,
+"end": 1.4,
+"type": "spacing",
+"logprob": -2.0861407392658293e-05
+},
+{
+"text": "ground",
+"start": 1.4,
+"end": 1.68,
+"type": "word",
+"logprob": -2.0861407392658293e-05
+},
+{
+"text": " ",
+"start": 1.68,
+"end": 1.74,
+"type": "spacing",
+"logprob": -2.1934269170742482e-05
+},
+{
+"text": "level.",
+"start": 1.74,
+"end": 2.06,
+"type": "word",
+"logprob": -5.9738365962402895e-05
+},
+{
+"text": " ",
+"start": 2.06,
+"end": 2.06,
+"type": "spacing",
+"logprob": -5.8412379075889476e-06
+},
+{
+"text": "He",
+"start": 2.8,
+"end": 2.86,
+"type": "word",
+"logprob": -5.8412379075889476e-06
+},
+{
+"text": " ",
+"start": 2.86,
+"end": 2.9,
+"type": "spacing",
+"logprob": -0.00011693747364915907
+},
+{
+"text": "lies",
+"start": 2.9,
+"end": 3.16,
+"type": "word",
+"logprob": -0.00011693747364915907
+},
+{
+"text": " ",
+"start": 3.16,
+"end": 3.22,
+"type": "spacing",
+"logprob": -1.5735502529423684e-05
+},
+{
+"text": "flat",
+"start": 3.22,
+"end": 3.62,
+"type": "word",
+"logprob": -1.5735502529423684e-05
+},
+{
+"text": " ",
+"start": 3.62,
+"end": 4.0,
+"type": "spacing",
+"logprob": -0.5759559869766235
+},
+{
+"text": "under",
+"start": 4.0,
+"end": 4.14,
+"type": "word",
+"logprob": -0.5759559869766235
+},
+{
+"text": " ",
+"start": 4.14,
+"end": 4.18,
+"type": "spacing",
+"logprob": -3.576278118089249e-07
+},
+{
+"text": "the",
+"start": 4.18,
+"end": 4.24,
+"type": "word",
+"logprob": -3.576278118089249e-07
+},
+{
+"text": " ",
+"start": 4.24,
+"end": 4.28,
+"type": "spacing",
+"logprob": -6.806619057897478e-05
+},
+{
+"text": "bullets",
+"start": 4.28,
+"end": 4.66,
+"type": "word",
+"logprob": -6.806619057897478e-05
+},
+{
+"text": " ",
+"start": 4.66,
+"end": 4.9,
+"type": "spacing",
+"logprob": -0.00029905137489549816
+},
+{
+"text": "and",
+"start": 4.9,
+"end": 5.04,
+"type": "word",
+"logprob": -0.00029905137489549816
+},
+{
+"text": " ",
+"start": 5.04,
+"end": 5.1,
+"type": "spacing",
+"logprob": -8.093983342405409e-05
+},
+{
+"text": "shoots",
+"start": 5.1,
+"end": 5.36,
+"type": "word",
+"logprob": -8.093983342405409e-05
+},
+{
+"text": " ",
+"start": 5.36,
+"end": 5.42,
+"type": "spacing",
+"logprob": -2.861018856492592e-06
+},
+{
+"text": "back.",
+"start": 5.42,
+"end": 5.72,
+"type": "word",
+"logprob": -4.515188302320894e-05
+}
+],
+"transcription_id": "zGAxEul1ojqX6OhYfimX",
+"audio_duration_secs": 5.76
+}

@@ -1,0 +1,27 @@
+{
+ "elfego": {
+  "short": "Elfego, the tall skinny teen hero",
+  "desc": "Elfego, the hero: a 19-year-old Hispanic New Mexican who looks like a gangly boy of 17-19: a baby face with soft round cheeks, a small chin, big youthful eyes, smooth skin with NO wrinkles, NO cheek lines, NO eye bags, NO stubble; only a few wispy moustache hairs; the look of a skinny kid playing lawman, not a grown man. Shape: a tall thin rectangle, head to body about 1:3.5, a long neck, long thin arms with big bony hands, small boots. Big head with a smooth round boyish face, warm olive skin with a flat terracotta blush, thick black eyebrows, large calm heavy-lidded dark almond eyes, a faint thin teenage moustache, short black hair. Silhouette anchors (always present): a wide FLAT-brimmed black hat with a low flat crown, and a TURQUOISE neckerchief (the only turquoise in the film). Off-white collarless shirt, charcoal vest with a crude lopsided star hand-cut from a tin can (dull grey, dented uneven points), brown gun belt with two holstered revolvers, slate trousers, black boots. HEAD SIZE IS CRUCIAL: a very big caricature head; the whole body is only about 3.5 head-heights tall (measure it: from the top of the hat brim line to the boots is 3.5 times the head height), the head clearly the biggest, most readable part of the figure.",
+  "expr": "calm half-smile with heavy lids, cold narrowed stare, wide-eyed surprise, gritted teeth while aiming, amused smirk, relaxed eyes closed"
+ },
+ "prisoner": {
+  "short": "the round drunk cowboy",
+  "desc": "The drunk cowboy, about 30. Shape: a big round ball, head to body about 1:2.5, a huge round belly, short stubby legs, big soft hands. Round ruddy face, a big red bulb nose, black stubble drawn as one flat shape, a gap-toothed grin, small dark eyes. Battered cream hat pushed back, faded rust-red shirt, brown leather vest, chaps, one revolver. HEAD SIZE IS CRUCIAL: a very big caricature head; the whole body is only about 2.5 head-heights tall (measure it: from the top of the hat brim line to the boots is 2.5 times the head height), the head clearly the biggest, most readable part of the figure.",
+  "expr": "drunk whooping laugh with mouth wide open, gap-toothed grin, terrified bulging eyes, sulky pout, smug grin, sleepy drunk"
+ },
+ "boss": {
+  "short": "the triangle-shaped cowboy boss",
+  "desc": "The cowboy boss and loudmouth, about 40. Shape: an upside-down triangle with sharp diagonals, head to body about 1:3.5, broad pointed shoulders tapering to thin legs, long bony pointing fingers. Long sharp-chinned face, ruddy sunburnt skin, narrow mean pale eyes, a pointed straw-blond moustache. A tall pinched tan hat with a sharp crease, a long sandy duster coat, a dark slate shirt, a rifle. HEAD SIZE IS CRUCIAL: a very big caricature head; the whole body is only about 3.5 head-heights tall (measure it: from the top of the hat brim line to the boots is 3.5 times the head height), the head clearly the biggest, most readable part of the figure.",
+  "expr": "furious shout with mouth huge open, sneer, narrowed suspicious eyes, shocked jaw drop, snarling teeth, sniffing the air puzzled"
+ },
+ "foreman": {
+  "short": "the square heavy foreman",
+  "desc": "The cowboy foreman, about 45. Shape: a heavy square block, head to body about 1:3, a thick neck, huge forearms and fists. Square jaw, ruddy skin, a heavy brown walrus moustache, small squinting eyes, thick brows. A dark grey cattleman hat with a pinched crown, a sandy-brown vest over a bone shirt, a revolver. HEAD SIZE IS CRUCIAL: a very big caricature head; the whole body is only about 3 head-heights tall (measure it: from the top of the hat brim line to the boots is 3 times the head height), the head clearly the biggest, most readable part of the figure.",
+  "expr": "sneering grin, twitching angry glare, shocked wide eyes, yelling, smug laugh, fear as he falls"
+ },
+ "deputy": {
+  "short": "the tall neat county deputy",
+  "desc": "A county deputy sheriff from the town, about 40, clearly NOT an old man and NOT a villager. Shape: a tall upright cylinder, head to body about 1:3.5, straight posture, long arms with neat gloved hands. A long calm face, tan skin, a short neat BLACK beard and moustache, small round wire spectacles, steady patient eyes. A black bowler (derby) hat, a long BOTTLE-GREEN frock coat buttoned up, a cream shirt with a thin black string tie, a shiny brass five-point star on the coat, polished black boots; no gun drawn. HEAD SIZE IS CRUCIAL: a very big caricature head; the whole body is only about 3.5 head-heights tall, the head clearly the biggest, most readable part of the figure.",
+  "expr": "calm reassuring smile, earnest talking with open mouth, patient listening, firm stern look, raised eyebrows surprise, relieved smile"
+ }
+}

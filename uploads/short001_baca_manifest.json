@@ -1,0 +1,42 @@
+{
+ "case": "Brunt Films Short #001: Elfego Baca (Frisco, 1884)",
+ "channel_handle": "@BruntFilms",
+ "defaults": {
+  "language": "en",
+  "made_for_kids": false,
+  "synthetic_media": true,
+  "license": "youtube",
+  "embeddable": true
+ },
+ "uploads": [
+  {
+   "key": "short_001",
+   "kind": "short",
+   "file": "experiments/level1/baca10/final_1440_cover.mp4",
+   "title": "How a 19-Year-Old Survived 4,000 Bullets 🤠",
+   "description": "In 1884, a 19-year-old with a homemade badge arrested one drunk cowboy in Frisco, New Mexico. The next morning dozens of his friends came back for him. What happened over the next 33 hours became a legend.\n\nBased on true events. Accounts differ, and many of the numbers (80 cowboys, 4,000 shots, the door's ~400 holes) come from Elfego Baca himself.\n\nSources:\n- True West, \"Uno, Dos, Tres!\": https://www.truewestmagazine.com/article/uno-dos-tres/\n- True West, \"The Legend of Elfego Baca\": https://www.truewestmagazine.com/article/the-legend-of-elfego-baca/\n- HistoryNet, \"This Self-Made Deputy Faced a 36-Hour Barrage of 4,000 Rifle Rounds — and Survived\": https://historynet.com/elfego-baca-new-mexico/\n- GUNS Magazine, \"Barricaded: The Elfego Baca Story\": https://gunsmagazine.com/guns/handguns/barricaded-the-elfego-baca-story/\n- Wikipedia, \"Frisco shootout\": https://en.wikipedia.org/wiki/Frisco_shootout\n\nTRUE STORY. Brunt Films: short animated films about people who take the hardest hits life can give, and rise. Subscribe @BruntFilms\n\nAnimated with AI tools. Voices, music and sound by ElevenLabs.\n\n#shorts #truestory #history #wildwest #animation",
+   "tags": [
+    "true story",
+    "elfego baca",
+    "frisco shootout",
+    "wild west",
+    "old west history",
+    "animated history",
+    "lawman",
+    "new mexico history",
+    "legends",
+    "survival story",
+    "brunt films"
+   ],
+   "category_id": "1",
+   "captions": "experiments/level1/baca10/final.srt",
+   "thumbnail": "experiments/level1/baca10/thumb/poster_1b.jpg",
+   "playlist": "True Stories",
+   "comment": "Would you have stayed in that shack? 🤠 Which real-life legend should we animate next?"
+  }
+ ],
+ "manual_after_upload": [
+  "in the YouTube app: Short -> Edit -> Cover -> pick the first frame (the poster)",
+  "pin the comment after it goes public (publish ... --comments)"
+ ]
+}

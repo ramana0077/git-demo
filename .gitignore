@@ -1,0 +1,24 @@
+# Secrets: never commit (each session signs in / gets keys on its own)
+token*.json
+client_secret*.json
+.pkce.json
+.env
+*.key
+# Media and build output (too big for git; finals live on YouTube / Drive)
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.mov
+*.webm
+*.zip
+**/build/
+**/out/
+**/frames/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+experiments/level1/*/tl/
+experiments/level1/*/tlc/
+experiments/level1/skill/words.json

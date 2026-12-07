@@ -1,0 +1,34 @@
+SHORT #1: paste these if you upload by hand in the YouTube app (otherwise Claude uploads it with the same text)
+
+TITLE
+How a 19-Year-Old Survived 4,000 Bullets 🤠
+
+DESCRIPTION
+In 1884, a 19-year-old with a homemade badge arrested one drunk cowboy in Frisco, New Mexico. The next morning dozens of his friends came back for him. What happened over the next 33 hours became a legend.
+
+Based on true events. Accounts differ, and many of the numbers (80 cowboys, 4,000 shots, the door's ~400 holes) come from Elfego Baca himself.
+
+Sources:
+- True West, "Uno, Dos, Tres!": https://www.truewestmagazine.com/article/uno-dos-tres/
+- True West, "The Legend of Elfego Baca": https://www.truewestmagazine.com/article/the-legend-of-elfego-baca/
+- HistoryNet, "This Self-Made Deputy Faced a 36-Hour Barrage of 4,000 Rifle Rounds — and Survived": https://historynet.com/elfego-baca-new-mexico/
+- GUNS Magazine, "Barricaded: The Elfego Baca Story": https://gunsmagazine.com/guns/handguns/barricaded-the-elfego-baca-story/
+- Wikipedia, "Frisco shootout": https://en.wikipedia.org/wiki/Frisco_shootout
+
+TRUE STORY. Brunt Films: short animated films about people who take the hardest hits life can give, and rise. Subscribe @BruntFilms
+
+Animated with AI tools. Voices, music and sound by ElevenLabs.
+
+#shorts #truestory #history #wildwest #animation
+
+TAGS
+true story, elfego baca, frisco shootout, wild west, old west history, animated history, lawman, new mexico history, legends, survival story, brunt films
+
+PINNED COMMENT (post after it is public, then pin)
+Would you have stayed in that shack? 🤠 Which real-life legend should we animate next?
+
+SETTINGS
+Visibility: Private (publish when you decide) · Audience: No, it's not made for kids · Altered or synthetic content: Yes
+Category: Film & Animation · Playlist: True Stories · Subtitles: final.srt (English)
+Cover: in the YouTube app, Edit -> Cover -> choose the FIRST frame (the "4,000 SHOTS. NOT ONE HIT." poster)
+Video file: experiments/level1/baca10/final_1440_cover.mp4 (1440x2520, 2:03; already sent to you in chat)

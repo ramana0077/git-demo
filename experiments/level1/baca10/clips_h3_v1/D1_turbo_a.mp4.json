@@ -1,0 +1,11 @@
+{
+ "take": "D1",
+ "refs": 9,
+ "pins": 5,
+ "dur": 12,
+ "length": 288,
+ "turbo": true,
+ "steps": 4,
+ "seed": 42,
+ "seconds": 268.4
+}

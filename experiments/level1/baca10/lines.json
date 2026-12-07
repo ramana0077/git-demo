@@ -1,0 +1,130 @@
+[
+ {
+  "speaker": "NARRATOR",
+  "text": "This door took nearly four hundred bullets. The man hiding behind it? Not a scratch.",
+  "start": 0.656,
+  "end": 6.4,
+  "take": "H1",
+  "file": "N01_t1"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "New Mexico, 1884. Texas cowboys shoot up the Hispanic village of Frisco, just for fun. The lawman can't stop them.",
+  "start": 12.55,
+  "end": 20.95,
+  "take": "V1",
+  "file": "N02_t1"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "So a skinny nineteen-year-old, Elfego Baca, pins on a homemade badge... and arrests one of them.",
+  "start": 22.575,
+  "end": 29.055,
+  "take": "A1",
+  "file": "N03_t1"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "The cowboy's friends ride in to free him. Elfego gives them to the count of three.",
+  "start": 29.875,
+  "end": 33.875,
+  "take": "A1",
+  "file": "N04_t2"
+ },
+ {
+  "speaker": "ELFEGO",
+  "text": "Uno. Dos. Tres.",
+  "start": 36.822,
+  "end": 43.742,
+  "take": "C1",
+  "file": "ELFEGO"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "Then he fires. Their foreman's horse rears at the shot and falls, crushing its rider to death.",
+  "start": 45.558,
+  "end": 51.078,
+  "take": "R1",
+  "file": "N06_t1"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "Next morning, the prisoner walks free with a five-dollar fine. But his friends want revenge for their foreman. Eighty of them, by Elfego's count.",
+  "start": 55.431,
+  "end": 63.415,
+  "take": "M1",
+  "file": "N07_t2"
+ },
+ {
+  "speaker": "COWBOY",
+  "text": "You're dead, kid!",
+  "start": 64.975,
+  "end": 66.265,
+  "take": "M1",
+  "file": "COWBOY"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "Elfego ducks into a tiny mud shack. The first cowboy at his door never gets up.",
+  "start": 68.742,
+  "end": 73.862,
+  "take": "S1",
+  "file": "N09_t1"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "They open fire. They try to burn him out, but the mud won't burn. Then, dynamite.",
+  "start": 74.942,
+  "end": 80.782,
+  "take": "S1",
+  "file": "N10_t2"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "But the floor sits below ground level. He lies flat, under the bullets and the blast, and shoots back.",
+  "start": 84.825,
+  "end": 91.785,
+  "take": "S3",
+  "file": "N11_t2"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "Next dawn, the cowboys smell something. He's cooking breakfast.",
+  "start": 96.447,
+  "end": 100.415,
+  "take": "D1",
+  "file": "N12_t1"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "Thirty-three hours in, a real deputy talks him out. He surrenders, but only if he keeps his guns.",
+  "start": 100.875,
+  "end": 107.195,
+  "take": "D1",
+  "file": "N13_t1"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "At his murder trial for the man at his door, the door itself is evidence.",
+  "start": 108.325,
+  "end": 112.885,
+  "take": "J1",
+  "file": "N14_t2"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "Self-defense. Not guilty.",
+  "start": 113.522,
+  "end": 115.565,
+  "take": "J1",
+  "file": "N15_t1"
+ },
+ {
+  "speaker": "NARRATOR",
+  "text": "Four thousand bullets. Nearly four hundred in that door alone. Not one found him.",
+  "start": 116.125,
+  "end": 122.045,
+  "take": "J1",
+  "file": "N16_t1"
+ }
+]

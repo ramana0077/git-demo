@@ -1,0 +1,584 @@
+{
+ "voice": null,
+ "resolution": "768P",
+ "image_resolution": "1K",
+ "look": {
+  "CHAR": "Style: a frame from a bold modern 2D animated feature with a hand-made print look: THICK confident dark-brown ink outlines (heavier on the outer silhouette), very few interior lines, big flat areas of colour with one crisp shadow shape per form, a fine paper grain. Strong caricature by shape: each character is built on one bold base shape, with a VERY BIG head (the body is only 2.5-3.5 head-heights tall), oversized expressive hands, small feet, a readable silhouette. Faces made to act: large almond eyes with big whites and dark pupils, thick expressive eyebrows, a wide mouth that can open huge, a big simple nose. Natural warm skin tones (olive, tan, ruddy, weathered) with a flat terracotta blush on cheeks and nose, never pink. Clothes in muted sand, rust, slate and bone colours. Not 3D, not anime, not glossy, not realistic proportions, not photographic. No text, no captions, no labels, no border.",
+  "ENV": "Background: a painted 2D animated-film background with a hand-made print look: simplified shapes, dark-brown coloured ink lines only on nearby buildings and props, distant land and sky with no lines at all, soft atmospheric haze toward the horizon, a fine paper grain over everything. Colour scheme: sunlit surfaces in warm ochre, sand and terracotta; every shadow a deep teal or indigo-blue (never black); skies a clean gradient from pale apricot at the horizon to dusty turquoise above, or deep indigo with a mustard moon at night. Hard directional light with long crisp shadows; three or four clear depth layers. Not 3D, not photographic. No text, no captions, no border.",
+  "LENS": "This is a close shot: the background is a soft, out-of-focus layer of a few large simple shapes, so the crisp inked subject pops out against it.",
+  "VIDEO": "Look: a 2D animated feature with a hand-made print look: dark-brown woodcut-like ink outlines, flat colour with one crisp shadow per form, paper grain, warm ochre and terracotta light against deep teal and indigo shadows. Nothing turns 3D, glossy, soft-painted or photographic, and no titles, captions or text appear.",
+  "DG": "Cinematic framing for a vertical 9:16 film: the main face or the key prop in the upper-middle of the frame, something in the near foreground for depth (a doorframe, a hat brim, a shoulder, a gun barrel), strong single-direction light, one clear subject."
+ },
+ "retime_flow": false,
+ "world": "Setting: New Mexico Territory in 1884: a tiny Hispanic farming village (Frisco) in a mountain valley of pines and red rock, flat-roofed adobe houses, dusty plazas. The villagers are Hispanic New Mexicans with olive and tan skin; the cowboys are rough Texas ranch hands with ruddy sunburnt skin. Every character is drawn in the bold caricature of the reference sheets: very big heads, big expressive faces and hands. Never write any readable text, numbers or logos anywhere in the picture.",
+ "characters": {
+  "elfego": "Elfego, the hero: a 19-year-old Hispanic New Mexican who looks like a gangly boy of 17-19: a baby face with soft round cheeks, a small chin, big youthful eyes, smooth skin with NO wrinkles, NO cheek lines, NO eye bags, NO stubble; only a few wispy moustache hairs; the look of a skinny kid playing lawman, not a grown man. Shape: a tall thin rectangle, head to body about 1:3.5, a long neck, long thin arms with big bony hands, small boots. Big head with a smooth round boyish face, warm olive skin with a flat terracotta blush, thick black eyebrows, large calm heavy-lidded dark almond eyes, a faint thin teenage moustache, short black hair. Silhouette anchors (always present): a wide FLAT-brimmed black hat with a low flat crown, and a TURQUOISE neckerchief (the only turquoise in the film). Off-white collarless shirt, charcoal vest with a crude lopsided star hand-cut from a tin can (dull grey, dented uneven points), brown gun belt with two holstered revolvers, slate trousers, black boots. HEAD SIZE IS CRUCIAL: a very big caricature head; the whole body is only about 3.5 head-heights tall (measure it: from the top of the hat brim line to the boots is 3.5 times the head height), the head clearly the biggest, most readable part of the figure.",
+  "prisoner": "The drunk cowboy, about 30. Shape: a big round ball, head to body about 1:2.5, a huge round belly, short stubby legs, big soft hands. Round ruddy face, a big red bulb nose, black stubble drawn as one flat shape, a gap-toothed grin, small dark eyes. Battered cream hat pushed back, faded rust-red shirt, brown leather vest, chaps, one revolver. HEAD SIZE IS CRUCIAL: a very big caricature head; the whole body is only about 2.5 head-heights tall (measure it: from the top of the hat brim line to the boots is 2.5 times the head height), the head clearly the biggest, most readable part of the figure.",
+  "boss": "The cowboy boss and loudmouth, about 40. Shape: an upside-down triangle with sharp diagonals, head to body about 1:3.5, broad pointed shoulders tapering to thin legs, long bony pointing fingers. Long sharp-chinned face, ruddy sunburnt skin, narrow mean pale eyes, a pointed straw-blond moustache. A tall pinched tan hat with a sharp crease, a long sandy duster coat, a dark slate shirt, a rifle. HEAD SIZE IS CRUCIAL: a very big caricature head; the whole body is only about 3.5 head-heights tall (measure it: from the top of the hat brim line to the boots is 3.5 times the head height), the head clearly the biggest, most readable part of the figure.",
+  "foreman": "The cowboy foreman, about 45. Shape: a heavy square block, head to body about 1:3, a thick neck, huge forearms and fists. Square jaw, ruddy skin, a heavy brown walrus moustache, small squinting eyes, thick brows. A dark grey cattleman hat with a pinched crown, a sandy-brown vest over a bone shirt, a revolver. HEAD SIZE IS CRUCIAL: a very big caricature head; the whole body is only about 3 head-heights tall (measure it: from the top of the hat brim line to the boots is 3 times the head height), the head clearly the biggest, most readable part of the figure.",
+  "deputy": "A county deputy sheriff from the town, about 40, clearly NOT an old man and NOT a villager. Shape: a tall upright cylinder, head to body about 1:3.5, straight posture, long arms with neat gloved hands. A long calm face, tan skin, a short neat BLACK beard and moustache, small round wire spectacles, steady patient eyes. A black bowler (derby) hat, a long BOTTLE-GREEN frock coat buttoned up, a cream shirt with a thin black string tie, a shiny brass five-point star on the coat, polished black boots; no gun drawn. HEAD SIZE IS CRUCIAL: a very big caricature head; the whole body is only about 3.5 head-heights tall, the head clearly the biggest, most readable part of the figure."
+ },
+ "locations": {
+  "frisco": "the dusty plaza of a tiny Hispanic farming village in 1880s New Mexico: flat-roofed tan adobe houses, one with a BLUE wooden door (landmark), strings of red chiles, a small adobe chapel with a bell gable, a big cottonwood tree, a well, pine mountains and red rock cliffs behind.",
+  "jacal": "a jacal at the edge of that village: a tiny one-room hut of rough upright wooden poles set in the ground and plastered with cracked brown mud, a flat dirt roof, a small mud chimney, one low single plank door of grey weathered boards (landmark); around it open dusty ground, a low adobe wall and two old wagons, pine mountains behind.",
+  "inside": "inside that tiny jacal, at night: a cramped single room only about three by four metres, a low ceiling of round poles just above a standing man's head, walls of rough upright poles with cracked brown MUD plaster between them (no planks), the packed dirt floor dug a foot and a half below the ground outside (a raised dirt ledge along the base of the walls, two dirt steps up to the threshold), exactly ONE low plank door, no windows, a small rounded mud fireplace in one corner with an iron griddle and a dented tin coffee pot; deep indigo darkness, thin orange light through holes and gaps.",
+  "court": "a small frontier courtroom of the 1880s: plain wooden plank walls, a raised judge's bench, a wooden railing, a jury box with twelve seats on the right, a defence table, rows of wooden benches, tall windows on the left with warm low light, a wooden floor."
+ },
+ "takes": [
+  {
+   "name": "H1",
+   "t0": 0.0,
+   "t1": 12.0,
+   "dur": 12,
+   "chars": [
+    "elfego"
+   ],
+   "loc": null,
+   "move": "00:00-00:01.5 the camera pulls straight back fast from the hole (ease-out) to reveal the riddled door; 00:02-00:03.5 it rushes forward and flies straight INTO one bullet hole; the frame goes dark and opens inside the hut on the glowing hole; 00:03.6-00:05 the camera spins round and drops onto <Subject 1>'s face. Acting: 00:05 his eyes flick open and look into the lens, 00:06 one eyebrow rises, 00:07 a slow cocky half-smile, 00:08 he blows a speck of dust off his lip. 00:09-00:12 constant slow push into his eye, then the camera tilts up into one bright beam until warm light fills the frame. He stays lying down.",
+   "pins": [
+    [
+     0.05,
+     "ENV LENS",
+     "Extreme close-up of one rough single plank door of grey weathered boards set in a mud-plastered pole wall: one splintered round bullet hole fills the frame centre, raw pale wood, the hole pitch dark. Light: cool blue-grey dawn with the first thin ochre rays.",
+     1,
+     "jacal"
+    ],
+    [
+     1.6,
+     "ENV DG",
+     "Medium shot, frontal: one rough single plank door of grey weathered boards in the mud wall of a tiny pole hut, riddled with hundreds of small dark round bullet holes, gunsmoke drifting. Light: cool blue-grey dawn with the first thin ochre rays.",
+     1,
+     "jacal"
+    ],
+    [
+     3.6,
+     "ENV LENS",
+     "Inside a dark tiny hut, extreme close-up: one small round bullet hole in a plank door glowing ochre, a thin straight beam of light toward the lens, indigo darkness around it.",
+     1,
+     "inside"
+    ],
+    [
+     5.0,
+     "CHAR LENS DG",
+     "Close-up, camera above looking down: the face of the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) as he lies flat on his back on a dirt floor, hat brim pushed up, calm heavy-lidded eyes looking straight into the lens, a small cocky half-smile; thin ochre beams of light cross just above his face. Not a scratch on him.",
+     1,
+     "inside"
+    ]
+   ],
+   "vo": [
+    [
+     "N01_t1",
+     0.4
+    ]
+   ],
+   "map": "0.000:0.000,12.000:12.000",
+   "in": "cut",
+   "dir": 1,
+   "narration": ""
+  },
+  {
+   "name": "V1",
+   "t0": 12.0,
+   "t1": 22.0,
+   "dur": 10,
+   "chars": [
+    "prisoner"
+   ],
+   "loc": null,
+   "move": "00:00-00:02 the camera drops fast out of the sun down into the village; 00:02.5 it whips sideways alongside <Subject 1> (whip 0.4 s): he whoops, mouth huge, fires into the air twice, his belly bouncing; 00:04.5 whip to the woman and boy, who flinch and squeeze their eyes shut as dust bursts above them; 00:06.5 whip to the old lawman, then a fast constant push straight at his face that never stops: he swallows, his moustache trembles, he yanks the blue door shut and the camera rushes on into the blue planks until they fill the frame. He never comes out.",
+   "pins": [
+    [
+     12.05,
+     "ENV DG",
+     "A huge white-hot sun disc in a pale sky over a mountain valley in New Mexico, 1880s; far below a tiny farming village of flat-roofed adobe houses. Light: hard bright midday sun from high left, short teal shadows.",
+     1,
+     "frisco"
+    ],
+    [
+     14.5,
+     "CHAR LENS DG",
+     "Low-angle close-up in the dusty village plaza: the round drunk cowboy <prisoner> (battered cream hat, rust-red shirt, big red bulb nose, gap-toothed) on a galloping brown horse, mouth wide open in a drunken whooping laugh, firing his revolver into the air, other riders and dust behind. Light: hard bright midday sun from high left, short teal shadows.",
+     1,
+     "frisco"
+    ],
+    [
+     16.8,
+     "CHAR ENV LENS",
+     "Close-up: a Hispanic village woman in a bone-white shawl ducks behind an adobe wall clutching a little boy, both with huge frightened eyes, a bullet chipping the wall above them. Light: hard bright midday sun from high left, short teal shadows.",
+     1,
+     "frisco"
+    ],
+    [
+     18.8,
+     "CHAR ENV LENS",
+     "Close-up: an old Hispanic village lawman with a grey moustache and a dented badge peeks out from behind a half-open BLUE wooden door, sweating, eyes wide with fear. Light: hard bright midday sun from high left, short teal shadows.",
+     1,
+     "frisco"
+    ]
+   ],
+   "vo": [
+    [
+     "N02_t1",
+     12.3
+    ]
+   ],
+   "map": "12.000:0.000,22.000:10.000",
+   "in": "cut",
+   "dir": 1,
+   "narration": ""
+  },
+  {
+   "name": "A1",
+   "t0": 22.0,
+   "t1": 35.0,
+   "dur": 13,
+   "chars": [
+    "elfego",
+    "prisoner",
+    "foreman"
+   ],
+   "loc": null,
+   "move": "00:00-00:02.5 from the very first frame the camera races backward fast and low ahead of <Subject 1>; 00:02.5 it tilts down to his hands: he pins the tin star on without breaking stride and taps it once; 00:04.5 a fast 90-degree arc as he snatches the gun from <Subject 2>, who squeals and wobbles; 00:07 the camera drops to the ground and races backward in front of the galloping riders (fast); 00:09.5 the horses skid to a stop, the camera rises and whips 120 degrees round behind <Subject 1>'s shoulder (0.5 s), then pushes forward fast past his shoulder toward the foreman, still moving at the last frame. Acting: the foreman snarls and spits; <Subject 1> rolls his shoulders once. Nobody fires.",
+   "pins": [
+    [
+     22.05,
+     "CHAR ENV DG",
+     "Very low angle medium close-up: the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) strides straight at the lens down the sunny plaza, jaw set, a shut blue door passing in the foreground; his vest has NO star yet. Light: hard bright midday sun from high left, short teal shadows.",
+     1,
+     "frisco"
+    ],
+    [
+     24.6,
+     "CHAR LENS",
+     "Close insert, camera moving backward ahead of him: the big bony brown hands of the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) pin a crude lopsided tin star, hand-cut from a tin can, onto his charcoal vest; turquoise neckerchief at the top of the frame. Light: hard bright midday sun from high left, short teal shadows.",
+     1,
+     "frisco"
+    ],
+    [
+     26.7,
+     "CHAR DG",
+     "Medium close-up, three-quarter: the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) grabs the round drunk cowboy <prisoner> (battered cream hat, rust-red shirt, big red bulb nose, gap-toothed) by the collar and twists the revolver out of his fist; the fat cowboy's eyes bulge, mouth a round O, his hat flying off. Light: hard bright midday sun from high left, short teal shadows.",
+     1,
+     "frisco"
+    ],
+    [
+     29.3,
+     "CHAR ENV DG",
+     "Late afternoon, camera at ground level: a gang of angry cowboys gallops straight at the lens in golden dust, the square heavy foreman <foreman> (dark grey hat, walrus moustache, sandy-brown vest) on a big white horse in front, yelling with his mouth wide open.",
+     1,
+     "frisco"
+    ],
+    [
+     32.4,
+     "CHAR ENV DG",
+     "Late afternoon, over the shoulder of the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) (his flat black hat brim and turquoise neckerchief big and soft in the near foreground): the line of cowboys has stopped fifteen metres away, the square heavy foreman <foreman> (dark grey hat, walrus moustache, sandy-brown vest) in the middle on the white horse, glaring.",
+     1,
+     "frisco"
+    ]
+   ],
+   "vo": [
+    [
+     "N03_t1",
+     22.2
+    ],
+    [
+     "N04_t2",
+     29.5
+    ]
+   ],
+   "map": "22.000:0.000,35.000:13.000",
+   "in": "cut",
+   "dir": 1,
+   "narration": ""
+  },
+  {
+   "name": "C1",
+   "t0": 35.0,
+   "t1": 44.0,
+   "dur": 9,
+   "chars": [
+    "elfego",
+    "foreman"
+   ],
+   "loc": null,
+   "move": "[Shot 1] a fast constant push straight into <Subject 1>'s eyes, his face clearly bigger every second; acting: his lips move once, his nostrils flare, a sweat drop runs down. [Shot 2] At 00:03.25 a hard cut to <Picture 2>: a fast push-in with a slight arc; acting: the foreman's grin twitches, he spits sideways, his fingers drum on his holster. [Shot 3] At 00:05.95 a hard cut to <Picture 3>: a fast push-in that never stops; acting: the fingers flex, curl, and tighten on the grip. He has not drawn yet.",
+   "pins": [
+    [
+     35.05,
+     "CHAR LENS",
+     "Extreme close-up, frontal: the eyes of the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) narrowed in a cold stare, a bead of sweat at his temple, the flat black hat brim across the top of the frame. Light: red-orange dusk, a low sun from the left, long indigo shadows, a deep red sky.",
+     1,
+     "frisco"
+    ],
+    [
+     38.3,
+     "CHAR LENS",
+     "Close-up, low angle: the square heavy foreman <foreman> (dark grey hat, walrus moustache, sandy-brown vest) on his white horse sneers, one eye twitching, his thick fingers hovering over the revolver on his hip. Light: red-orange dusk, a low sun from the left, long indigo shadows, a deep red sky.",
+     2,
+     "frisco"
+    ],
+    [
+     41.0,
+     "CHAR LENS",
+     "Extreme close-up: the bony right hand of the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) spread over the wooden grip of his holstered revolver, fingers flexing, the turquoise neckerchief end at the frame edge, red dust in the air. Light: red-orange dusk, a low sun from the left, long indigo shadows, a deep red sky.",
+     3,
+     "frisco"
+    ]
+   ],
+   "vo": [
+    [
+     "ELFEGO",
+     35.5
+    ]
+   ],
+   "map": "35.000:0.000,44.000:9.000",
+   "in": "cut",
+   "dir": 1,
+   "narration": ""
+  },
+  {
+   "name": "R1",
+   "t0": 44.0,
+   "t1": 53.0,
+   "dur": 9,
+   "chars": [
+    "elfego",
+    "foreman"
+   ],
+   "loc": null,
+   "move": "00:00-00:01 the shot: the camera jolts with the recoil; 00:01-00:02 a fast whip-orbit (0.5 s) round to the foreman's face as the horse rears; acting: his mouth opens in a yell, his hat flies off; 00:03-00:05 the horse topples backward while the camera rushes in fast and low and swings a fast half-orbit around the falling horse; 00:05-00:09 the camera charges straight into the rolling dust at full speed, then bursts up and out above it, the village turning below. No blood.",
+   "pins": [
+    [
+     44.05,
+     "CHAR DG",
+     "Close over the right shoulder of the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) (hat brim and turquoise neckerchief soft in the near foreground): his own arm thrust forward, revolver firing, a big flat orange muzzle flash; the riders fifteen metres away. Light: red-orange dusk, a low sun from the left, long indigo shadows, a deep red sky.",
+     1,
+     "frisco"
+    ],
+    [
+     45.4,
+     "CHAR LENS DG",
+     "Close-up: the square heavy foreman <foreman> (dark grey hat, walrus moustache, sandy-brown vest)'s face, eyes bulging in shock, mouth wide, as his big white horse rears up beneath him, the horse's head and flying mane filling the side of the frame. Light: red-orange dusk, a low sun from the left, long indigo shadows, a deep red sky.",
+     1,
+     "frisco"
+    ],
+    [
+     47.3,
+     "ENV DG",
+     "Medium shot, low angle: the big white horse topples over backward onto the foreman in an exploding cloud of red dust, other horses scattering. No blood. Light: red-orange dusk, a low sun from the left, long indigo shadows, a deep red sky.",
+     1,
+     "frisco"
+    ]
+   ],
+   "vo": [
+    [
+     "N06_t1",
+     44.1
+    ]
+   ],
+   "map": "44.000:0.000,53.000:9.000",
+   "in": "cut",
+   "dir": 1,
+   "narration": ""
+  },
+  {
+   "name": "M1",
+   "t0": 53.0,
+   "t1": 66.0,
+   "dur": 13,
+   "chars": [
+    "prisoner",
+    "boss"
+   ],
+   "loc": null,
+   "move": "00:00-00:02 out of the dust onto the coins: acting: he slaps them down, winks, and sniggers; 00:02-00:04.5 the camera follows him out through the doorway (the door frame passes the lens); 00:04.5-00:06 it cranes up fast over the rooftops to the ridge, more riders appearing; 00:07-00:09 it rushes in on the boss: he inhales, eyes narrowing; 00:09.5-00:11.5 he bellows three words, mouth huge, jabbing his finger at the lens; 00:11.5-00:13 the camera keeps rushing in until his glaring eyes fill the frame, he breathes hard. Nobody fires.",
+   "pins": [
+    [
+     53.05,
+     "CHAR LENS",
+     "Close insert: the stubby pink hand of the round drunk cowboy <prisoner> (battered cream hat, rust-red shirt, big red bulb nose, gap-toothed) slaps five silver coins on a rough wooden table; behind it his big face grins smugly, gap teeth showing. Light: apricot sunrise behind, long cool shadows.",
+     1,
+     "frisco"
+    ],
+    [
+     55.4,
+     "CHAR ENV DG",
+     "Medium shot from behind: the round drunk cowboy <prisoner> (battered cream hat, rust-red shirt, big red bulb nose, gap-toothed) swaggers out of a dark adobe doorway into the morning light of the plaza, plonking his cream hat back on. Light: apricot sunrise behind, long cool shadows.",
+     1,
+     "frisco"
+    ],
+    [
+     58.0,
+     "ENV DG",
+     "Wide, low angle: a long line of about eighty cowboys on horseback crests the ridge above the village, black-indigo silhouettes with rifles against a huge apricot sunrise. ",
+     1,
+     "frisco"
+    ],
+    [
+     60.6,
+     "CHAR LENS DG",
+     "Medium close-up, low angle: the triangle-shaped cowboy boss <boss> (tall pinched tan hat, pointed blond moustache, long sandy duster) on horseback on the ridge, chest swelling as he takes a huge breath, eyes narrowed, apricot sky behind. Light: apricot sunrise behind, long cool shadows.",
+     1,
+     "frisco"
+    ],
+    [
+     62.6,
+     "CHAR LENS DG",
+     "Close-up, low angle: the triangle-shaped cowboy boss <boss> (tall pinched tan hat, pointed blond moustache, long sandy duster) shouting with his mouth hugely open, one long bony finger jabbing straight at the lens. Light: apricot sunrise behind, long cool shadows.",
+     1,
+     "frisco"
+    ]
+   ],
+   "vo": [
+    [
+     "N07_t2",
+     53.3
+    ],
+    [
+     "COWBOY",
+     62.95
+    ]
+   ],
+   "map": "53.000:0.000,66.000:13.000",
+   "in": "cut",
+   "dir": 1,
+   "narration": ""
+  },
+  {
+   "name": "S1",
+   "t0": 66.0,
+   "t1": 81.0,
+   "dur": 15,
+   "chars": [
+    "elfego"
+   ],
+   "loc": null,
+   "move": "00:00-00:02 the camera tracks fast beside <Subject 1>, then he dives through the doorway; 00:02.5 the door slams; 00:03-00:04.5 the camera runs fast behind a cowboy who charges the door roaring, then swings fast round to the side as a shot punches through the door from inside and he drops; 00:06-00:08 the camera whips to the firing line: faces grimace, rifles kick; 00:08.5-00:10 a fast whip up to the roof, then a fast orbit around the torch as it lands and the flames fizzle on the mud; 00:10.5-00:12 the camera races fast and low toward the hut corner; 00:12 the dynamite goes off and the blast knocks the camera violently backward, spinning; 00:12.5-00:15 the flash fills the frame while the camera keeps shaking and tumbling back.",
+   "pins": [
+    [
+     66.05,
+     "CHAR DG",
+     "Medium close-up, tracking sideways: the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) sprints toward a tiny pole-and-mud hut, teeth gritted, hat pressed down with one hand, bullets kicking dust. Light: hard red afternoon sun.",
+     1,
+     "jacal"
+    ],
+    [
+     68.0,
+     "ENV DG",
+     "Medium shot: the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) dives head first through the low open doorway of the tiny pole-and-mud hut, legs flying. Light: hard red afternoon sun.",
+     1,
+     "jacal"
+    ],
+    [
+     69.3,
+     "LENS DG",
+     "Close-up: a cowboy in a rust shirt and tan hat charges one rough single plank door of grey weathered boards roaring, rifle raised to smash it. Light: hard red afternoon sun.",
+     1,
+     "jacal"
+    ],
+    [
+     70.6,
+     "ENV DG",
+     "Medium shot on the plank door: a fresh splintered bullet hole in its middle with a thin beam of light; the cowboy in the rust shirt lies still on the dirt in front of it, hat rolling. No blood.",
+     1,
+     "jacal"
+    ],
+    [
+     72.6,
+     "LENS DG",
+     "Close-up along a low adobe wall: three cowboys in tan hats fire rifles at the lens, faces screwed up, flat orange muzzle flashes, smoke. Light: dusk, red sky.",
+     1,
+     "jacal"
+    ],
+    [
+     75.0,
+     "ENV LENS",
+     "Close insert: a flaming torch lands on the dirt roof edge of the tiny pole hut, orange flames licking the mud and going out. Dusk.",
+     1,
+     "jacal"
+    ],
+    [
+     77.5,
+     "ENV DG",
+     "Wide: a dynamite blast at one corner of the tiny pole hut at dusk, a huge bright flat-drawn explosion of dust and splinters.",
+     1,
+     "jacal"
+    ]
+   ],
+   "vo": [
+    [
+     "N09_t1",
+     66.2
+    ],
+    [
+     "N10_t2",
+     72.4
+    ]
+   ],
+   "map": "66.000:0.000,81.000:15.000",
+   "in": "cut",
+   "dir": 1,
+   "narration": ""
+  },
+  {
+   "name": "S3",
+   "t0": 81.0,
+   "t1": 93.0,
+   "dur": 12,
+   "chars": [
+    "elfego"
+   ],
+   "loc": null,
+   "move": "00:00-00:03 dust settles; a fast constant push toward <Subject 1>'s face at floor level; acting: his eyes track the beams as new holes punch through, a splinter drops on his hat brim and he blows it away. 00:03.5-00:05 the camera whips one full fast 360-degree orbit around him while he stays flat at the centre; at the fastest moment a wall post sweeps across the lens. 00:05-00:07 it lands frontal on his face; 00:07-00:08 he raises the revolver and fires once through a gap in the wall, the flash lighting his face; 00:08-00:12 he lies flat, a tiny smirk, while the camera pushes in fast until the smirk fills the frame. He never stands up.",
+   "pins": [
+    [
+     81.05,
+     "CHAR ENV LENS",
+     "Inside the tiny dark hut at night, camera at floor level: close-up of the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) lying flat on his belly on the sunken dirt floor (a raised dirt ledge along the wall base above him), revolver ready, calm cold eyes; dozens of thin orange beams of firelight shoot through bullet holes in the walls just above his head. Light: night, deep indigo darkness lit only by flickering orange firelight through holes and gaps.",
+     1,
+     "inside"
+    ]
+   ],
+   "vo": [
+    [
+     "N11_t2",
+     82.2
+    ]
+   ],
+   "map": "81.000:0.000,93.000:12.000",
+   "in": "cut",
+   "dir": 1,
+   "narration": ""
+  },
+  {
+   "name": "D1",
+   "t0": 93.0,
+   "t1": 105.0,
+   "dur": 12,
+   "chars": [
+    "boss",
+    "elfego",
+    "deputy"
+   ],
+   "loc": null,
+   "move": "[Shot 1] a fast push-in on his nose; acting: the boss sniffs twice, frowns, his moustache twitches. [Shot 2] At 00:01.95 the camera dives fast through a bullet hole into the hut onto the hand flipping the tortilla; 00:03 the camera pulls back fast and arcs round <Subject 2> chewing, sipping, deadpan, one eyebrow up. [Shot 3] At 00:05.55 a cut: the camera arcs fast around <Subject 3> as he talks, nods, gestures with open gloved hands; 00:08 the door opens and <Subject 2> steps out with his guns on; the camera pulls back fast and low the whole time, making him a heroic figure. Nobody fires.",
+   "pins": [
+    [
+     93.05,
+     "CHAR LENS DG",
+     "Close-up at dawn behind a low adobe wall: the triangle-shaped cowboy boss <boss> (tall pinched tan hat, pointed blond moustache, long sandy duster) lifts his nose and sniffs the air, eyes rolling up, puzzled; the scorched bullet-riddled hut blurred behind him. Light: cool blue-grey dawn with the first thin ochre rays.",
+     1,
+     "jacal"
+    ],
+    [
+     95.0,
+     "CHAR LENS",
+     "Close insert inside the hut at dawn: a tortilla sizzling on an iron griddle over a small fire, a bony brown hand flipping it, a dented tin coffee pot steaming. Light: cool blue-grey dawn with the first thin ochre rays.",
+     2,
+     "inside"
+    ],
+    [
+     96.2,
+     "CHAR ENV LENS",
+     "Medium close-up inside the tiny mud hut at dawn: the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) sits cross-legged chewing a tortilla, sipping coffee, deadpan, ochre beams through the bullet holes. Light: cool blue-grey dawn with the first thin ochre rays.",
+     2,
+     "inside"
+    ],
+    [
+     98.6,
+     "CHAR ENV LENS",
+     "Close-up, afternoon: the tall county deputy <deputy> (black bowler hat, round spectacles, short black beard, bottle-green coat, brass star) at the scorched bullet-riddled plank door of the tiny hut, talking earnestly with open hands. Light: warm afternoon.",
+     3,
+     "jacal"
+    ],
+    [
+     101.4,
+     "CHAR ENV DG",
+     "Very low angle medium close-up, afternoon: the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) steps out through the bullet-riddled plank door of the scorched pole-and-mud hut, both revolvers still on his hips, chin up, a cocky smile, the tall county deputy <deputy> (black bowler hat, round spectacles, short black beard, bottle-green coat, brass star) beside him. Light: warm afternoon.",
+     3,
+     "jacal"
+    ]
+   ],
+   "vo": [
+    [
+     "N12_t1",
+     93.3
+    ],
+    [
+     "N13_t1",
+     98.0
+    ]
+   ],
+   "map": "93.000:0.000,105.000:12.000",
+   "in": "cut",
+   "dir": 1,
+   "narration": ""
+  },
+  {
+   "name": "J1",
+   "t0": 105.0,
+   "t1": 120.0,
+   "dur": 15,
+   "chars": [
+    "elfego"
+   ],
+   "loc": null,
+   "move": "00:00-00:02 the camera pulls back fast ahead of the men carrying the door; 00:02-00:04.5 it whips to the jurors and tracks fast along the jury box: acting: they gasp, one covers his mouth, one counts holes with a finger; 00:04.5-00:07.5 whip to <Subject 1>: he grins and exhales, his black hat stays ON his head the whole time; 00:07.5-00:15 one fast, constant, perfectly linear push into the door and into one hole near its middle, never stopping, as ONE calm dark eye behind it (only the eye, never a whole face) fills the hole, looks into the lens and blinks once.",
+   "pins": [
+    [
+     105.05,
+     "ENV DG",
+     "A small 1880s frontier courtroom: two men in shirtsleeves carry one rough single plank door of grey weathered boards, riddled with hundreds of bullet holes, down the aisle toward the lens. Light: warm amber window light, dusty air.",
+     1,
+     "court"
+    ],
+    [
+     107.4,
+     "LENS DG",
+     "Close-up: three jurors in the jury box lean forward, eyes huge, one with his hand over his mouth, the bullet-riddled door blurred in the foreground. Light: warm amber window light, dusty air.",
+     1,
+     "court"
+    ],
+    [
+     110.0,
+     "CHAR LENS",
+     "Close-up: the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) seated at the defence table, still WEARING his wide flat-brimmed black hat, short BLACK hair, exactly the face from his sheet, breaking into a relieved boyish grin, hands flat on the table. Light: warm amber window light, dusty air.",
+     1,
+     "court"
+    ],
+    [
+     113.0,
+     "ENV DG",
+     "Medium shot, frontal, centred: one rough single plank door of grey weathered boards, loose, propped upright before the jury box, riddled with hundreds of small round bullet holes, thin beams of window light through them. Light: warm amber window light, dusty air.",
+     1,
+     "court"
+    ],
+    [
+     117.0,
+     "CHAR LENS",
+     "Extreme close-up of one round bullet hole in the plank door; through it, close behind the door, one calm heavy-lidded dark eye of the boyish teen deputy <elfego> (big round young face, wide flat-brimmed black hat, turquoise neckerchief, charcoal vest with a crude tin star) looks straight into the lens. Light: warm amber window light, dusty air.",
+     1,
+     "court"
+    ]
+   ],
+   "vo": [
+    [
+     "N14_t2",
+     105.2
+    ],
+    [
+     "N15_t1",
+     110.2
+    ],
+    [
+     "N16_t1",
+     113.0
+    ]
+   ],
+   "map": "105.000:0.000,120.000:15.000",
+   "in": "cut",
+   "dir": 1,
+   "narration": ""
+  }
+ ]
+}

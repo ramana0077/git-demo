@@ -1,0 +1,11 @@
+{
+ "take": "S3",
+ "refs": 3,
+ "pins": 1,
+ "dur": 12,
+ "length": 288,
+ "turbo": true,
+ "steps": 4,
+ "seed": 42,
+ "seconds": 199.1
+}

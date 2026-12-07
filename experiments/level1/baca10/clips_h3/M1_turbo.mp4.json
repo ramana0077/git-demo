@@ -1,0 +1,11 @@
+{
+ "take": "M1",
+ "refs": 8,
+ "pins": 5,
+ "dur": 13,
+ "length": 312,
+ "turbo": true,
+ "steps": 4,
+ "seed": 42,
+ "seconds": 302.1
+}
