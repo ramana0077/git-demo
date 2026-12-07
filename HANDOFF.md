@@ -30,3 +30,16 @@
 - YouTube sign-in is per session (not in git): say "sign in Brunt" in a new session.
 - Not in git (too big): videos and audio (`*.mp4`, `*.wav`, `*.mp3`). Short #001 is live on YouTube; its audio stems and
   1440 master exist only in the older session's container unless backed up.
+
+## Google Drive backup (7 Dec 2026)
+- Folder **"Brunt Films"** in the owner's personal Drive: https://drive.google.com/drive/folders/1Aq1OLJJMoanWnIYW7eggjHVnDp3dLN5Z
+  - `Short 001 - Elfego Baca (PUBLISHED)`: finals (1440 with/without cover, 768p, cover version), srt, mix.wav, vo.wav, 4 posters,
+    zips of voice lines, music+SFX, the 10 clips used and 7 alternates (15 files, ~900 MB, checksums verified).
+  - `Library (every Short)`: sfx_library.zip, music_library.zip, upscaler_weights.zip, channel_art_and_upload_pack.zip.
+- Tool: `python3 youtube/drive_backup.py backup/<name>.json [--dry-run]` (re-runs skip files already there).
+- Sign-in: separate Drive-only sign-in with the owner's personal account, permission `drive.file` (the app sees only files
+  it created): "sign in Brunt Drive" -> `YT_CHANNEL=brunt_drive python3 youtube/yt_publish.py auth-desktop`, saved as
+  `youtube/token_brunt_drive.json` (not in git). YouTube stays on the Brunt Films channel sign-in (`token_brunt.json`).
+- Every new Short: add `backup/shortNNN_backup.json` (finals, srt, mix, voice lines, clips, covers) and run it after posting.
+- `backup/short001_backup.json` and `library_backup.json` point at the old studio container paths (one-time migration);
+  restore from Drive into `experiments/level1/baca10/` if Short 001 media is needed again.

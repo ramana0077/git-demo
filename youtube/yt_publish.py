@@ -45,7 +45,8 @@ def device_auth():
 
 # ---------- desktop sign-in (adds youtube.force-ssl: subtitles + comments) ----------
 DESKTOP = os.path.join(HERE, 'client_secret_desktop.json'); PKCE = os.path.join(HERE, '.pkce.json')
-SCOPES_FULL = SCOPES + ['https://www.googleapis.com/auth/youtube.force-ssl']   # YouTube only: this studio never asks for Drive
+SCOPES_FULL = (['https://www.googleapis.com/auth/drive.file'] if os.environ.get('YT_CHANNEL') == 'brunt_drive'   # Drive-only sign-in (personal account) for backups
+               else SCOPES + ['https://www.googleapis.com/auth/youtube.force-ssl'])   # YouTube sign-in (Brunt Films channel)
 REDIRECT = 'http://localhost:8765/'
 def desktop_start():
     import secrets, hashlib, base64, urllib.parse
@@ -64,15 +65,16 @@ def desktop_finish(url):
     if q.get('state', [''])[0] != p['state']: die('state mismatch: start again with  auth-desktop')
     cid, sec = client()
     tok = token_post(dict(code=q['code'][0], code_verifier=p['verifier'], grant_type='authorization_code', redirect_uri=REDIRECT), cid, sec)
-    if 'force-ssl' not in tok.get('scope', ''): die('signed in, but the subtitles/comments permission was not granted (tick every box on the consent page).')
+    missing = [x.rsplit('/', 1)[-1] for x in SCOPES_FULL if x not in tok.get('scope', '')]
+    if missing: die('signed in, but not every permission was granted (' + ', '.join(missing) + '): tick every box on the consent page.')
     saved = dict(refresh_token=tok['refresh_token'], client_id=cid, token_uri='https://oauth2.googleapis.com/token', scopes=SCOPES_FULL)
     if sec: saved['client_secret'] = sec          # file fallback only; proxy mode stores no client secret
     json.dump(saved, open(TOKEN, 'w')); os.chmod(TOKEN, 0o600); os.remove(PKCE)
+    if os.environ.get('YT_CHANNEL') == 'brunt_drive': print('✓ Drive backup sign-in saved as', os.path.basename(TOKEN)); return
     try:
         me = youtube().channels().list(part='snippet', mine=True).execute().get('items', [])
         print('  signed-in channel: ' + (f"{me[0]['snippet']['title']} ({me[0]['snippet'].get('customUrl', '')})" if me else 'none'), '-> saved as', os.path.basename(TOKEN))
     except Exception as e: print('  (could not read the channel name:', e, ')')
-    if 'auth/drive' not in tok.get('scope', '') and not os.environ.get('YT_CHANNEL'): print('⚠ Drive permission not granted: uploads work, but the automatic Drive backup will not (sign in again and tick every box).')
     print('✓ signed in with subtitles + comments permission (' + ('client file' if sec else 'Basic auth via the network proxy') + '); token saved.' + ('' if 'refresh_token_expires_in' not in tok else f"  ⚠ expires in {tok['refresh_token_expires_in']//3600} h: app is still in Testing"))
 
 def captions_only(path):

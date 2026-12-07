@@ -1,0 +1,23 @@
+{
+ "root": "root",
+ "folder": "Brunt Films/Library (every Short)",
+ "base": "/home/user/deadgiveaway-studio/experiments/level1/",
+ "zips": {
+  "sfx_library.zip": [
+   "baca10/sfx/*",
+   "baca/sfx/*"
+  ],
+  "music_library.zip": [
+   "baca10/music/*",
+   "baca/music/*"
+  ],
+  "upscaler_weights.zip": [
+   "/tmp/claude-0/-home-user-deadgiveaway-studio/58b6a489-328c-56ba-8bed-42f02cf30431/scratchpad/up/realesr-animevideov3.pth"
+  ],
+  "channel_art_and_upload_pack.zip": [
+   "/home/user/git-demo/channel/art/*.jpg",
+   "/home/user/git-demo/channel/upload_pack/*",
+   "/home/user/git-demo/channel/art/fonts/*"
+  ]
+ }
+}

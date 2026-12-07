@@ -28,7 +28,8 @@ This repo is ONLY for Brunt Films. Never mix it with any other channel or studio
   (`python3 youtube/yt_publish.py ...`; this repo always uses the Brunt sign-in `youtube/token_brunt.json`). The owner
   approves the sign-in ("sign in Brunt"); Claude never signs in to the Google account itself.
 - **Never** print, paste, commit or back up secrets (`token*.json`, `client_secret*.json`, keys).
-- **Before the session ends:** commit and push, and update `HANDOFF.md`.
+- **Media backup:** files git can't hold go to the Drive folder "Brunt Films" (`youtube/drive_backup.py`, see HANDOFF).
+- **Before the session ends:** commit and push, back up new media to Drive, and update `HANDOFF.md`.
 
 ## Map
 | Folder | What |

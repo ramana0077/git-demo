@@ -1,0 +1,36 @@
+{
+ "root": "root",
+ "folder": "Brunt Films/Short 001 - Elfego Baca (PUBLISHED)",
+ "base": "/home/user/deadgiveaway-studio/experiments/level1/",
+ "files": [
+  "baca10/final_1440_cover.mp4",
+  "baca10/final_1440.mp4",
+  "baca10/final.mp4",
+  "baca10/final_cover.mp4",
+  "baca10/final.srt",
+  "baca10/mix.wav",
+  "baca10/vo.wav",
+  "baca10/thumb/poster_1b.png",
+  "baca10/thumb/poster_1c.png",
+  "baca10/thumb/poster_2.png",
+  "baca10/thumb/poster_3.png"
+ ],
+ "zips": {
+  "voice_lines_short001.zip": [
+   "baca10/vo/*",
+   "baca10/lines.json",
+   "baca10/script.txt"
+  ],
+  "music_sfx_short001.zip": [
+   "baca10/music/*",
+   "baca10/sfx/*"
+  ],
+  "clips_short001_used.zip": [
+   "baca10/clips_h3/*.mp4",
+   "baca10/clips_h3/*.json"
+  ],
+  "clips_short001_alternates.zip": [
+   "baca10/clips_h3_v1/*"
+  ]
+ }
+}
